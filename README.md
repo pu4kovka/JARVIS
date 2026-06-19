@@ -44,7 +44,7 @@ main.py
 [Miniconda](https://docs.conda.io/en/latest/miniconda.html), Python 3.10.
 
 ```bash
-git clone https://github.com/ТВОЙ_НИК/ТВОЙ_РЕПО.git
+git clone https://github.com/pu4kovka/JARVIS.git
 cd ТВОЙ_РЕПО
 
 conda create -n jarvis python=3.10 -y
