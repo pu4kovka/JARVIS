@@ -1,0 +1,17 @@
+requests
+python-dotenv
+loguru
+qdrant-client
+rapidfuzz
+faster-whisper
+pvporcupine
+torch
+sounddevice
+numpy
+scipy
+pywin32
+pyautogui
+pynput
+pillow
+psutil
+gradio_client

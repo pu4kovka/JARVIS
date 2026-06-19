@@ -1,0 +1,13 @@
+.env
+contacts.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+temp.wav
+result.wav
+*.wav.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
